@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 5px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.3);
+  border-radius: 10px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 128, 128, 0.5);
+}
+
+@keyframes star-highlight {
+  0% { background-color: transparent; }
+  50% { background-color: rgba(244, 199, 36, 0.4); } 
+  100% { background-color: transparent; }
+}
+
+.highlight-msg {
+  animation: star-highlight 1.5s ease-in-out;
+}
+
+.leaflet-container { z-index: 1 !important; }

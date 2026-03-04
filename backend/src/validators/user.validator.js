@@ -1,0 +1,31 @@
+import { z } from 'zod';
+
+export const updateProfileSchema = z.object({
+  fullname: z.string().min(3).max(50).optional(),
+  bio: z.string().max(150).optional(),
+  age: z.coerce.number().min(18).optional(),
+  gender: z.enum(["Woman", "Man", "Prefer not to say", "Male", "Female", "Other"]).optional(),
+  location: z.string().optional(),
+  latitude: z.coerce.number().optional(),
+  longitude: z.coerce.number().optional(),
+  height: z.coerce.number().optional(),
+  weight: z.coerce.number().optional(),
+  education: z.string().optional(),
+  pronouns: z.string().optional(),
+  orientation: z.string().optional(),
+  maritalStatus: z.string().optional(),
+  zodiac: z.string().optional(),
+  religion: z.string().optional(),
+  drinking: z.string().optional(),
+  smoking: z.string().optional(),
+  children: z.string().optional(),
+  profilePicture: z.string().optional(),
+  coreValue: z.array(z.string()).optional(),
+  nationality: z.array(z.string()).optional(),
+  ethnicity: z.array(z.string()).optional(),
+  language: z.array(z.string()).optional(),
+  learningLanguages: z.array(z.string()).optional(),
+  relationshipGoal: z.array(z.string()).optional(),
+  pets: z.array(z.string()).optional(),
+  interests: z.array(z.string()).optional()
+});
